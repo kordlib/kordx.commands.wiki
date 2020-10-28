@@ -153,13 +153,13 @@ That's right, we haven't supplied a prefix for the bot yet. While it's valid to 
 
 ```kotlin
 val prefix = prefix { 
-    kord { "+" }
+    kord { literal("+") }
 }
 ```
 
 If you've worked with prefixes before, this might seem a bit different than what you're used to. Since `kordx.commands` is able to run multiple contexts at the same time, you're allowed to define a prefix per context. `kordx.commands.kord` comes with an extension function named `kord` that'll set the prefix for the `KordContext`.
 
-> If you want to use the same prefix for all contexts, you can use `add(CommonContext) { "your-prefix" }` and *not* set any prefix for specific contexts.
+> If you want to use the same prefix for all contexts, you can use `add(CommonContext) { literal("your-prefix") }` and *not* set any prefix for specific contexts.
 
 Prefixes itself are also autowirable, so these will be picked up on your next compile.
 
