@@ -81,7 +81,7 @@ fun pingCommand() = command("ping") {
 
 > There's no real reason to make pingCommand a function, you can just as well make it a property.
 
-* `@AutoWired`: Will make the command automatically included in the generated `configure` block. (If you are autowiring things, make sure they are **public a top-level declaration**, the annotation processor won't be able to interact with your function/property otherwise!)
+* `@AutoWired`: Will make the command automatically included in the generated `configure` block. (If you are autowiring things, make sure they are **public and top-level declarations**, the annotation processor won't be able to interact with your function/property otherwise!)
 
 *  `@ModuleName`: In `kordx.commands` all commands belong to a (single) module, this annotation tells our processor to which module this command belongs. Omitting this annotation will lead to a compile time error.
 
